@@ -1,0 +1,528 @@
+{
+  "version": 2,
+  "license": "All source recordings: CC0 1.0 Universal. https://creativecommons.org/publicdomain/zero/1.0/",
+  "sources": {
+    "83292": {
+      "author": "surrey_film",
+      "title": "Distant Fireworks.aif",
+      "recording": "5 November 2009, rural Surrey, England, distant Guy Fawkes Night fireworks echoing through pine woods; Zoom H2 front stereo mics.",
+      "source": "https://freesound.org/people/surrey_film/sounds/83292/",
+      "preview": "https://cdn.freesound.org/previews/83/83292_1328296-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "546832": {
+      "author": "kooust",
+      "title": "Distant Fireworks.wav",
+      "recording": "Distant Guy Fawkes fireworks, residential UK, Zoom F8 and XY microphone pair; sections selected away from obvious sirens.",
+      "source": "https://freesound.org/people/kooust/sounds/546832/",
+      "preview": "https://cdn.freesound.org/previews/546/546832_1842841-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "261222": {
+      "author": "lwdickens",
+      "title": "footsteps snow crunchy close.wav",
+      "source": "https://freesound.org/people/lwdickens/sounds/261222/",
+      "preview": "https://cdn.freesound.org/previews/261/261222_2663250-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "recording": "Close dry snow footsteps, cropped to granular friction."
+    },
+    "870719": {
+      "author": "CHallSmith",
+      "title": "Glasses Clink, Several Takes",
+      "source": "https://freesound.org/people/CHallSmith/sounds/870719/",
+      "preview": "https://cdn.freesound.org/previews/870/870719_18412227-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "recording": "Thin wine glasses clink, takes 5, 2 and 6."
+    },
+    "750684": {
+      "author": "LukaCafuka",
+      "title": "Firework Launch (1)",
+      "source": "https://freesound.org/people/LukaCafuka/sounds/750684/",
+      "preview": "https://cdn.freesound.org/previews/750/750684_16236894-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "347163": {
+      "author": "Kinoton",
+      "title": "Firework Single Rocket #1",
+      "source": "https://freesound.org/people/Kinoton/sounds/347163/",
+      "preview": "https://cdn.freesound.org/previews/347/347163_2247456-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorNote": "Kinoton also requests that raw sound files not be resold or made available standalone. Only the edited, filtered, recut excerpts are intended for use in the work.",
+      "authorPage": "https://freesound.org/people/Kinoton/"
+    },
+    "455547": {
+      "author": "Kinoton",
+      "title": "Firework Single Rocket #2",
+      "source": "https://freesound.org/people/Kinoton/sounds/455547/",
+      "preview": "https://cdn.freesound.org/previews/455/455547_2247456-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorNote": "Kinoton also requests that raw sound files not be resold or made available standalone. Only the edited, filtered, recut excerpts are intended for use in the work.",
+      "authorPage": "https://freesound.org/people/Kinoton/"
+    },
+    "455546": {
+      "author": "Kinoton",
+      "title": "Firework Single Rocket #3",
+      "source": "https://freesound.org/people/Kinoton/sounds/455546/",
+      "preview": "https://cdn.freesound.org/previews/455/455546_2247456-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorNote": "Kinoton also requests that raw sound files not be resold or made available standalone. Only the edited, filtered, recut excerpts are intended for use in the work.",
+      "authorPage": "https://freesound.org/people/Kinoton/"
+    },
+    "140725": {
+      "author": "j1987",
+      "title": "whistlingrocket_3.wav",
+      "source": "https://freesound.org/people/j1987/sounds/140725/",
+      "preview": "https://cdn.freesound.org/previews/140/140725_367313-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "851144": {
+      "author": "misternormmedia",
+      "title": "match strike",
+      "source": "https://freesound.org/people/misternormmedia/sounds/851144/",
+      "preview": "https://cdn.freesound.org/previews/851/851144_10556713-hq.mp3",
+      "recording": "Zoom H1essential",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "673815": {
+      "author": "Techienanna",
+      "title": "Match strike (all).wav",
+      "source": "https://freesound.org/people/Techienanna/sounds/673815/",
+      "preview": "https://cdn.freesound.org/previews/673/673815_3798635-hq.mp3",
+      "recording": "Zoom H2",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "730078": {
+      "author": "brokenmachinery",
+      "title": "paper-slide",
+      "source": "https://freesound.org/people/brokenmachinery/sounds/730078/",
+      "preview": "https://cdn.freesound.org/previews/730/730078_15107455-hq.mp3",
+      "recording": "gentle brush of moving paper",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "242721": {
+      "author": "sergeeo",
+      "title": "burning air",
+      "source": "https://freesound.org/people/sergeeo/sounds/242721/",
+      "preview": "https://cdn.freesound.org/previews/242/242721_2042115-hq.mp3",
+      "recording": "small paper particles burning",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "495390": {
+      "author": "Nox_Sound",
+      "title": "Foley_Clothes_Jacket_Whoosh_Sequence_Stereo.wav (also indexed as Foley_Whoosh_Clothes.wav)",
+      "source": "https://freesound.org/people/Nox_Sound/sounds/495390/",
+      "preview": "https://cdn.freesound.org/previews/495/495390_9250976-hq.mp3",
+      "recording": "Zoom H5, light jacket whoosh #4 of 6",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "845502": {
+      "author": "TSP-Talk",
+      "title": "Quiet Winter Night with Light Snow & Wind – Altenthann Ambience - 260215_001",
+      "source": "https://freesound.org/people/TSP-Talk/sounds/845502/",
+      "preview": "https://cdn.freesound.org/previews/845/845502_14079354-hq.mp3",
+      "recording": "Quiet snowy night with a light breeze in rural Germany, captured through an open window.",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "575380": {
+      "author": "Cinetony",
+      "title": "Leaves rustle in the wind",
+      "source": "https://freesound.org/people/Cinetony/sounds/575380/",
+      "preview": "https://cdn.freesound.org/previews/575/575380_5985747-hq.mp3",
+      "recording": "Wind rustling through forest leaves.",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "editing": {
+    "fire": "19 independent, non-overlapping natural events from official Freesound HQ previews. 48 kHz mono PCM16; 42 Hz high-pass, 11.8 kHz low-pass; short edge fades, gain only. No pitch or time changes.",
+    "snow": "Five close snow grain excerpts; high-pass/low-pass, fades and gain.",
+    "glass": "Three separate clinks; high-pass, gentle upper-mid reduction, low-pass, edge fades and gain.",
+    "encoding": "Freesound HQ previews are MP3, not original lossless recordings. Original bank preserved: 19 fire, 5 snow, 3 glass, mono VBR MP3 48 kHz. New scene cues and stereo beds: 48 kHz FLAC 16-bit. No synthetic layers or pitch/speed shifts.",
+    "launch": "Five distinct firework field recordings; cuts relative to decoded Freesound HQ previews. 48 kHz mono PCM16, per-take HPF/EQ/LPF, cosine edge fades, gain, no added sound, no pitch/time shift. Initial reports and final explosions excluded. MP3 previews are lossy sources.",
+    "opening": "Wick, paper, ember and ring: 48 kHz mono PCM16, high/low-pass Hz as specified, quarter-sine in / half-sine out fades in ms, -6 dBFS peak.",
+    "winter": "115 Hz high-pass; narrow -8/-5 dB notches (3200/3300 Hz Q180), +24 dB, [141,164) followed by equal-power [164,167) to [138,141), 26s total.",
+    "spring": "95 Hz high-pass; +13.43485744 dB, [9,44) followed by a smoothstep equal-power [44,49) to [4,9) crossfade, 40s total."
+  },
+  "clips": [
+    {
+      "id": "wick1",
+      "type": "wick",
+      "sourceID": "851144",
+      "startSec": 0.889,
+      "endSec": 1.397,
+      "processing": "HP 163, LP 10700, fades 49/249",
+      "sha256": "de14069305590a139be6121293dbdc2bc06535d09293d08c534c914ca1602679"
+    },
+    {
+      "id": "wick2",
+      "type": "wick",
+      "sourceID": "673815",
+      "startSec": 6.613,
+      "endSec": 6.929,
+      "processing": "HP 172, LP 8650, fades 52/107",
+      "sha256": "c113f5ad36240f60216fc421c39bee2e1692ea12f93da27163eb6a3000708dfc"
+    },
+    {
+      "id": "paper",
+      "type": "paper",
+      "sourceID": "730078",
+      "startSec": 0.0,
+      "endSec": 0.398,
+      "processing": "HP 115, LP 9800, fades 14/110",
+      "sha256": "ced52bfe526f0a3164ba2772730d8eed691bb042e50dfd23f0279d86e62269a3"
+    },
+    {
+      "id": "ember",
+      "type": "ember",
+      "sourceID": "242721",
+      "startSec": 1.486,
+      "endSec": 2.302,
+      "processing": "HP 202, LP 8900, fades 170/321",
+      "sha256": "418ee62e98a44277bfe63b7798ec4ffe66a2ed8c4e323a99a47e5dafba69d401"
+    },
+    {
+      "id": "ring",
+      "type": "ring",
+      "sourceID": "495390",
+      "startSec": 4.01,
+      "endSec": 4.56,
+      "processing": "HP 80, LP 9500, fades 26/155",
+      "sha256": "5cfad33d0375d97a5abd961362afd83eb969b89cc9b29778c8a1a04bbf2b23f5"
+    },
+    {
+      "id": "fire01",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 2.5,
+      "endSec": 4.46,
+      "sha256": "1c8e181e42ad057758a1af18643423b653de3bb96cd8f6127bf2355d4edded03"
+    },
+    {
+      "id": "fire02",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 4.8,
+      "endSec": 6.83,
+      "sha256": "d478cb3661237873c13f098cd6d01609e673d79f52306a88abcd881d2873c891"
+    },
+    {
+      "id": "fire03",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 7.55,
+      "endSec": 9.24,
+      "sha256": "6c6b8fe034fc0a5c72cce8a04c140c3fae6c6aac5524b05a767ef3c94c25aa59"
+    },
+    {
+      "id": "fire04",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 9.6,
+      "endSec": 10.94,
+      "sha256": "799b01c4460503b0a58d601af0061b2e87eb956904393c7427de113a19703119"
+    },
+    {
+      "id": "fire05",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 15.19,
+      "endSec": 17.22,
+      "sha256": "7f41e7b3b84fa1c75eb3a76437e3946e9a4da3f49f42a3564b0b3e1f6e17c34b"
+    },
+    {
+      "id": "fire06",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 17.48,
+      "endSec": 18.67,
+      "sha256": "5bce992edfca7b0be584c480fd553350161e53721f6af9ed4407bcbb882824d7"
+    },
+    {
+      "id": "fire07",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 18.76,
+      "endSec": 20.56,
+      "sha256": "b47de0fe0fbb56b655444908f1b890dfa7c5fdc646c24837418c3aced74b61bf"
+    },
+    {
+      "id": "fire08",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 21.47,
+      "endSec": 22.78,
+      "sha256": "cfe7051268c05d9fc11f62671c2bb4ff60ceff92171f0be35e04ee4d94a5c19a"
+    },
+    {
+      "id": "fire09",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 22.87,
+      "endSec": 24.04,
+      "sha256": "53e7cf88b4e6ab34a82f45705249cccc7f06ef48a3bf3f91714d962fd25d419d"
+    },
+    {
+      "id": "fire10",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 24.1,
+      "endSec": 25.64,
+      "sha256": "fcb0bcfae9dea8ae09f180555be54a90fa60a52d8c96282b47122574b5a860b0"
+    },
+    {
+      "id": "fire11",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 29.52,
+      "endSec": 30.69,
+      "sha256": "9f0488e49daae2b72505789a493e9c4f1d2e137b87b23c13e9bb81fe48a3a0b7"
+    },
+    {
+      "id": "fire12",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 31.8,
+      "endSec": 33.73,
+      "sha256": "9c66a2bae6700f25e379706245a47c099190a00228912649193521f363e336d3"
+    },
+    {
+      "id": "fire13",
+      "type": "fire",
+      "sourceID": "83292",
+      "startSec": 33.83,
+      "endSec": 35.58,
+      "sha256": "0f3e8907d21ae212910c6858813441999db335de9b9636e567fa2a722676bf6c"
+    },
+    {
+      "id": "fire14",
+      "type": "fire",
+      "sourceID": "546832",
+      "startSec": 13.26,
+      "endSec": 15.24,
+      "sha256": "3b86237e38b466c40046c01f4c71f235ed8fa57d6f2c1d0069be827228aea5f5"
+    },
+    {
+      "id": "fire15",
+      "type": "fire",
+      "sourceID": "546832",
+      "startSec": 15.91,
+      "endSec": 17.1,
+      "sha256": "5311b0fe218d2a3797e20fe6456db959f4c1bdb1aea3e379df3bd097e43d8246"
+    },
+    {
+      "id": "fire16",
+      "type": "fire",
+      "sourceID": "546832",
+      "startSec": 17.14,
+      "endSec": 19.04,
+      "sha256": "5217eaceb4fdc6f638089cb795ff23c8f4a12a2ccd3a85fbfda872485163e93a"
+    },
+    {
+      "id": "fire17",
+      "type": "fire",
+      "sourceID": "546832",
+      "startSec": 25.54,
+      "endSec": 27.53,
+      "sha256": "d4d03b55958bbf3aeeaac0f175a7446abfe6f0f439ad86db2d1403c592a71207"
+    },
+    {
+      "id": "fire18",
+      "type": "fire",
+      "sourceID": "546832",
+      "startSec": 53.76,
+      "endSec": 55.81,
+      "sha256": "90d19cc87a3b2355f606c3d620ec4d39551a37ae5bd8ef052909cd1dc758e207"
+    },
+    {
+      "id": "fire19",
+      "type": "fire",
+      "sourceID": "546832",
+      "startSec": 70.58,
+      "endSec": 72.2,
+      "sha256": "45ef0397017975242fcc54da980b58555f3f7820abf5cb7173ced6d210c658db"
+    },
+    {
+      "id": "snow01",
+      "type": "snow",
+      "sourceID": "261222",
+      "startSec": 3.444,
+      "endSec": 3.894,
+      "sha256": "2206a3e99b03a4dc59ceaedebf1afea327bc7a1f15f13f1f53e3d4c9c472c4a9"
+    },
+    {
+      "id": "snow02",
+      "type": "snow",
+      "sourceID": "261222",
+      "startSec": 6.607,
+      "endSec": 6.987,
+      "sha256": "b5702c7d9f911e09ea722c935f40b6c7797d7ed1e9d20cd845fdd3c272bdd493"
+    },
+    {
+      "id": "snow03",
+      "type": "snow",
+      "sourceID": "261222",
+      "startSec": 14.144,
+      "endSec": 14.514,
+      "sha256": "4dbb4222d81a531bdd109ff6530b376686a9fe98d53799615430a92e89aef830"
+    },
+    {
+      "id": "snow04",
+      "type": "snow",
+      "sourceID": "261222",
+      "startSec": 18.373,
+      "endSec": 18.823,
+      "sha256": "10e18f33d5a479f1769ed9905995ecbbd13dcb097363b18f8fe7a9941dbed018"
+    },
+    {
+      "id": "snow05",
+      "type": "snow",
+      "sourceID": "261222",
+      "startSec": 24.571,
+      "endSec": 24.964,
+      "sha256": "6565b4562e27f6356f3eee098a5cb58584c61b9c802d388e0a9e68d6ce436399"
+    },
+    {
+      "id": "glass02",
+      "type": "glass",
+      "sourceID": "870719",
+      "startSec": 9.499,
+      "endSec": 10.219,
+      "sha256": "c2cacd769827d936471c05c95baea24870f012064f7f2eb1e957e79fa9cf9d52"
+    },
+    {
+      "id": "glass03",
+      "type": "glass",
+      "sourceID": "870719",
+      "startSec": 2.493,
+      "endSec": 3.273,
+      "sha256": "4f382f8f8989d899bac8c042fea9251cdb4f9997332d82c3aaad54ae5dc63d43"
+    },
+    {
+      "id": "glass04",
+      "type": "glass",
+      "sourceID": "870719",
+      "startSec": 11.839,
+      "endSec": 12.599,
+      "sha256": "f718fde5df325ce146992a54521ead190a1a8ba480ac9eff9e0c04ee3fb92fcf"
+    },
+    {
+      "id": "launch01",
+      "type": "launch",
+      "sourceID": "750684",
+      "startSec": 0.105,
+      "endSec": 0.805,
+      "whistle": false,
+      "processing": {
+        "ffmpeg": "highpass=f=110,equalizer=f=3700:t=q:w=1.15:g=-3.5,lowpass=f=6500",
+        "fadeInSec": 0.027,
+        "fadeOutSec": 0.116,
+        "gainDb": -6.787
+      },
+      "description": "Full-bodied, airy flare; recorded before New Year 2019.",
+      "sha256": "f7567f271fea8f5652c47cfae5310ead0e07f2e42cbac3615b882f21a7d3d071"
+    },
+    {
+      "id": "launch02",
+      "type": "launch",
+      "sourceID": "347163",
+      "startSec": 0.148,
+      "endSec": 0.838,
+      "whistle": false,
+      "processing": {
+        "ffmpeg": "highpass=f=115,equalizer=f=2850:t=q:w=1.9:g=-5,lowpass=f=5800",
+        "fadeInSec": 0.036,
+        "fadeOutSec": 0.148,
+        "gainDb": 0.411
+      },
+      "description": "Broad fizz into a moderate whistling sweep, medium distance.",
+      "sha256": "2ac1bc5130cf7433f88a0bb95617e058421d8ed0113fcfa85000624b6708ec50"
+    },
+    {
+      "id": "launch03",
+      "type": "launch",
+      "sourceID": "455547",
+      "startSec": 0.12,
+      "endSec": 0.8,
+      "whistle": false,
+      "processing": {
+        "ffmpeg": "highpass=f=115,equalizer=f=2900:t=q:w=1.65:g=-4.5,lowpass=f=5600",
+        "fadeInSec": 0.033,
+        "fadeOutSec": 0.138,
+        "gainDb": -0.335
+      },
+      "description": "Short breathy two-part rush, medium distance.",
+      "sha256": "c156953da04c9a0c8ca00a0abff898051cc5a28bd27d1babb36acea6815808a9"
+    },
+    {
+      "id": "launch04",
+      "type": "launch",
+      "sourceID": "455546",
+      "startSec": 0.222,
+      "endSec": 0.902,
+      "whistle": true,
+      "processing": {
+        "ffmpeg": "highpass=f=115,equalizer=f=2800:t=q:w=1.25:g=-8,lowpass=f=5200",
+        "fadeInSec": 0.045,
+        "fadeOutSec": 0.147,
+        "gainDb": 0.279
+      },
+      "description": "Tonal glissando receding into air, medium distance; deliberately quieter.",
+      "sha256": "024313dd3fee5802a3405d91782176ac1714ab1720d2f990a4fac0b9d3825a01"
+    },
+    {
+      "id": "launch05",
+      "type": "launch",
+      "sourceID": "140725",
+      "startSec": 0.181,
+      "endSec": 0.841,
+      "whistle": true,
+      "processing": {
+        "ffmpeg": "highpass=f=155,equalizer=f=3500:t=q:w=2:g=-10,lowpass=f=4550",
+        "fadeInSec": 0.052,
+        "fadeOutSec": 0.134,
+        "gainDb": -1.407
+      },
+      "description": "Lightest and most distant in this mix; flutter with a long fading whistle; explosive report at 1.50 s excluded.",
+      "sha256": "7a95677e9089a43e47388adf821f39dcc2ebe6b7e14619d867ce17a472e75fa8"
+    },
+    {
+      "id": "winter",
+      "type": "winter",
+      "sourceID": "845502",
+      "startSec": 138,
+      "endSec": 167,
+      "gain": 0.143,
+      "loopStart": 0,
+      "loopEnd": 26,
+      "sha256": "10dde9ee84dfbb8dde3aaf9b1d75d063c2515854605c3fe2b88e255d59d5bca2",
+      "packet": "field-beds.json"
+    },
+    {
+      "id": "spring",
+      "type": "spring",
+      "sourceID": "575380",
+      "startSec": 4,
+      "endSec": 49,
+      "gain": 0.151,
+      "loopStart": 0,
+      "loopEnd": 40,
+      "sha256": "2796e24f871fd755418b58c5c0587ac002539b76de3f98fdcefaa70dabb155b3",
+      "packet": "field-beds.json"
+    }
+  ]
+}

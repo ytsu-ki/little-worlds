@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ede9e0">
+<title>2027 · 新岁安好</title>
+<link rel="icon" href="data:,">
+<link rel="preload" as="image" href="assets/bindings/lion-face.webp" fetchpriority="high">
+<link rel="stylesheet" href="assets/letter.css">
+<script src="assets/greeting.js"></script>
+<script src="assets/kinetics.js"></script>
+<script src="assets/folio-base.js"></script>
+<script src="assets/folio.js"></script>
+<script src="assets/letter.js" data-card="lion"></script>
+<noscript><style>#flat {display:grid} #scene,#envelope-stage{display:none}</style></noscript>
+</head>
+<body class="paper-book" data-cover="lion">
+<div id="flat" aria-label="静态预览">
+  <picture>
+    <source media="(max-aspect-ratio: 4/5)" srcset="assets/card-flat-tall.jpg">
+    <img loading="lazy" alt="月塔和梅枝迎着满月，桥下有一叶灯船。" src="assets/card-flat.jpg">
+  </picture>
+  <p role="status">静态预览</p>
+</div>
+<canvas id="scene" aria-label="新岁安好立体贺卡。方向键转动，数字一到七近看月塔、年糕铺、花灯、拱桥、茶楼、织坊、书舍。按 F 放烟花，按 Esc 返回。"></canvas>
+<div id="envelope-stage" class="paper-reader">
+  <div id="cover-object">
+    <div class="underlay" aria-hidden="true"></div>
+    <div class="ink-holder"></div>
+    <div id="paper-print" aria-hidden="true"></div>
+    <button id="envelope" type="button" aria-label="展开灯里人家"></button>
+  </div>
+</div>
+<footer hidden aria-hidden="true" inert>
+  <span id="hint"></span><button id="home">回到全景</button>
+  <button id="toggle" aria-expanded="false">展开贺卡</button>
+  <button id="sound" aria-label="声音" aria-pressed="false">声音</button>
+</footer>
+<dialog id="boot-retry" aria-labelledby="boot-message" oncancel="event.preventDefault()">
+  <p id="boot-message">信笺未能完整载入，请重试。</p>
+  <button type="button" onclick="location.reload()">重新载入</button>
+</dialog>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!document.querySelector('#write-letter') ||
+        (/^#letter\b/i.test(location.hash) && !(window.GREETING && window.GREETING.message))) {
+      document.getElementById('boot-retry').showModal();
+    }
+  });
+</script>
+</body>
+</html>

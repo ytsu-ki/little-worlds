@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.webp binary
+*.jpg binary
+*.png binary
+*.woff2 binary
+snow-globe/scene-*.txt -text -diff
+snow-globe/field-*.json -text -diff
+xinsui/assets/bindings/*-data.js -text -diff

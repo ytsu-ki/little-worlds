@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250">
+  <defs>
+    <g id="light" stroke="#485d46" stroke-width="4" stroke-linejoin="round" fill="none">
+      <path d="M0 -560V-42M-7 -35a7 7 0 1 0 14 0a7 7 0 1 0-14 0M0 -28V0"/>
+      <path d="M-107 47Q-56 56-16 0H16Q56 56 107 47L69 74H-69Z" fill="#71947a"/>
+      <path d="M-65 74V189L-35 222H35L65 189V74M-68 185L-30 198H30L68 185M-34 73V195M34 73V195"/>
+      <path d="M-48 61L-18 12M48 61L18 12M-101 54H101M-72 67H72" stroke="#efd9a1"/>
+      <path d="M-9 222L0 246L9 222Z" fill="#879564"/>
+      <path d="M0 239Q-24 289 18 326M5 239Q-4 293 29 315M10 239Q2 277 32 303" stroke="#9d542c" stroke-width="6"/>
+      <path d="M-15 285Q-21 300 5 322M-72 66V135M72 66V135" stroke="#bd8841" stroke-width="3.5"/>
+      <path d="M-72 61L-81 69L-73 75L-63 69ZM72 61L81 69L73 75L63 69Z" fill="#b18855"/>
+      <path d="M0 104Q24 106 9 123Q30 102 22 139Q20 146 8 140Q27 168 0 160Q-21 168 -8 140Q-29 156 -24 130Q-21 111 -10 124Q-20 109 0 104Z" fill="#819d72" stroke="none"/>
+      <circle r="8" cy="135" fill="#eec571" stroke="none"/>
+    </g>
+    <g id="side">
+      <use href="#light" transform="translate(165 278) scale(1.07)"/>
+      <use href="#light" transform="translate(324 630) scale(.73)"/>
+      <g stroke="#927549" stroke-width="3.2" fill="none">
+        <path d="M54 1012Q166 973 232 1061T490 1009M9 1060Q126 1032 186 1086T394 1110M9 1073Q126 1045 186 1099T394 1123"/>
+        <path d="M40 338H109Q108 323 91 325Q76 302 60 320Q49 314 48 327H40M395 785H300Q304 765 324 773Q346 755 356 774H398" stroke="#9d845a"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#side"/>
+  <use href="#side" transform="translate(1000 0) scale(-1 1)"/>
+</svg>

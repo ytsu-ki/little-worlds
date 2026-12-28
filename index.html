@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f2e9"><title>Little Worlds · Interactive Miniatures</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e9;color:#24302f;font:15px/1.65 -apple-system,'PingFang SC',sans-serif}main{max-width:1220px;margin:auto;padding:0 4.5% 44px}h1,h2,p{margin:0}h1,h2,header div,footer{font-family:'Baskerville','Iowan Old Style',Georgia,serif}header{display:flex;justify-content:space-between;align-items:center;padding:38px 0 26px;border-bottom:1px solid #bdb6a4;margin-bottom:26px}h1{font-size:clamp(2.35rem,5.1vw,4.1rem);font-weight:600;line-height:1.2;letter-spacing:.105em}i{font-style:normal;display:inline-block;background:#983527;color:#fff3d8;box-shadow:inset 0 0 0 1px #f4d3ac,inset 0 0 0 3px #983527;outline:1px solid #983527;font-size:14px;line-height:1.14;letter-spacing:.05em;transform:rotate(-4deg);vertical-align:middle;padding:5px;border-radius:2px;margin-left:9px}header div{font-size:17px;letter-spacing:.2em;text-align:right}header div small{display:block;font:italic 13px Georgia;color:#705d48;letter-spacing:.04em;margin-top:5px}
+section{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 20px}a{color:inherit;text-decoration:none;min-width:0}a:focus-visible{outline:3px solid #a83c2c;outline-offset:5px}.img{overflow:hidden;background:#0e161b;aspect-ratio:1000/760}img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s}a:hover img{transform:scale(1.045)}.detail{padding:12px 0 0}.detail small{font-size:12px;color:#826344;letter-spacing:.13em}h2{font-size:clamp(20px,2vw,25px);line-height:1.4;font-weight:600;margin:4px 0}h2 span{float:right;font:normal 20px/1.6 Georgia;color:#856043}.detail p{font-size:13px;color:#54605d}a:first-child{grid-column:1/-1;display:grid;grid-template-columns:57% 43%;align-items:center;background:#090e17;color:#f6ebd5}a:first-child .img{aspect-ratio:1.42}a:first-child .detail{padding:24px 10% 24px 5%}a:first-child small{color:#dfb987}a:first-child h2{font-size:clamp(32px,4.1vw,51px);margin:11px 0 12px;letter-spacing:.08em}a:first-child p{font:18px/1.58 'Baskerville',Georgia,serif;color:#d6d2c3}a:first-child span{display:none}a:first-child .detail:after{content:'Explore the globe →';display:inline-block;font-size:14px;letter-spacing:.13em;margin-top:32px;border-bottom:1px solid #ab895b;padding:0 0 4px;color:#edc994}footer{display:flex;justify-content:space-between;margin-top:46px;padding-top:16px;border-top:1px solid #bdb6a4;letter-spacing:.12em;font-size:13px;color:#6c6b60}
+@media(max-width:780px){section{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}header{padding:28px 0 22px;margin-bottom:19px}header div{font-size:13px;letter-spacing:.08em}header div small{font-size:11px}a:first-child p{font-size:14px}a:first-child .detail:after{margin-top:18px}}
+@media(max-width:590px){a:first-child{display:block}a:first-child .img{aspect-ratio:1.38}a:first-child .detail{padding:14px 22px 22px}a:first-child h2{margin:3px 0}a:first-child .detail:after{font-size:13px;margin-top:11px}h1{letter-spacing:.04em;font-size:34px}i{font-size:10px;padding:4px;margin-left:6px}.detail small{font-size:11px}.detail p{font-size:12px}header div{font-size:12px}header div small{font-size:10px}footer{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){a:hover img{transform:none}img{transition:none}}
+
+h1,h2{letter-spacing:-.025em;font-weight:500}
+header div,footer{letter-spacing:.025em}
+header div small{letter-spacing:.09em;text-transform:uppercase;font-size:10px}
+a:first-child h2{letter-spacing:-.025em;line-height:1.07;font-size:clamp(33px,3.65vw,48px);max-width:8em}
+a:first-child .detail{padding-right:14%}
+a:first-child .detail:after{letter-spacing:.04em}
+.detail small{font:500 10px/1.4 -apple-system,BlinkMacSystemFont,Arial,sans-serif;text-transform:uppercase;letter-spacing:.11em}
+.detail p{line-height:1.6}
+a:first-child .img{position:relative}
+a:first-child .img:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 79%,#090e17)}
+@media(max-width:980px){section{grid-template-columns:repeat(2,minmax(0,1fr))}a:first-child .detail{padding-right:8%}}
+@media(max-width:590px){a:first-child .img:after{background:linear-gradient(0deg,#090e17,transparent 9%)}a:first-child h2{max-width:none;font-size:29px;margin:5px 0 8px}.detail small{letter-spacing:.05em;font-size:9px}header div{font-size:12px}header div small{font-size:8px}h2{line-height:1.14;margin-bottom:9px}h2 span{font-size:15px}.detail p{font-size:13px}footer{font-size:12px}}
+.piece h2{display:flex;align-items:baseline;justify-content:space-between;gap:5px}
+.piece h2 span{flex:none;line-height:1}
+@media(max-width:510px){.piece:not(:first-child) h2 span{display:none}}
+@media(max-width:358px){header div{font-size:10px}h1{font-size:29px}}
+</style></head>
+<body>
+<main>
+  <header>
+    <h1>Little Worlds</h1>
+    <div>Interactive miniatures<small>Jiangnan &nbsp; / &nbsp; 2027</small></div>
+  </header>
+  <section aria-label="Collection">
+    <a class="piece" href="./snow-globe/">
+      <div class="img"><img src="./preview/snow-globe.jpg" width="1000" height="760" alt=""></div>
+      <div class="detail">
+        <small>01 &nbsp;/&nbsp; Snow globe</small>
+        <h2>Water Town in Glass<span aria-hidden="true">↗</span></h2>
+        <p>Shake the globe to turn a winter night into a spring morning. Press Space for fireworks.</p>
+      </div>
+    </a>
+    <a class="piece" href="./xinsui/">
+      <div class="img"><img src="./preview/xinsui.jpg" width="1000" height="760" alt="" loading="lazy"></div>
+      <div class="detail">
+        <small>02 &nbsp;/&nbsp; Interactive letter</small>
+        <h2>A New Year Letter<span aria-hidden="true">↗</span></h2>
+        <p>Choose a cover, write a note, and unfold a lantern-lit town.</p>
+      </div>
+    </a>
+    <a class="piece" href="./jiangnan/">
+      <div class="img"><img src="./preview/jiangnan.jpg" width="1000" height="760" alt="" loading="lazy"></div>
+      <div class="detail">
+        <small>03 &nbsp;/&nbsp; Midnight countdown</small>
+        <h2>Jiangnan in Miniature<span aria-hidden="true">↗</span></h2>
+        <p>Turn the village in your hands. Tap a bridge lantern to count down to midnight.</p>
+      </div>
+    </a>
+    <a class="piece" href="./dengming/">
+      <div class="img"><img src="./preview/dengming.jpg" width="1000" height="760" alt="" loading="lazy"></div>
+      <div class="detail">
+        <small>04 &nbsp;/&nbsp; Pop-up card</small>
+        <h2>Lights of the Year<span aria-hidden="true">↗</span></h2>
+        <p>Open the red cover to watch a snowy town rise from the page.</p>
+      </div>
+    </a>
+    <a class="piece" href="./huating/">
+      <div class="img"><img src="./preview/huating.jpg" width="1000" height="760" alt="" loading="lazy"></div>
+      <div class="detail">
+        <small>05 &nbsp;/&nbsp; Pop-up card</small>
+        <h2>Moonlit Crossing<span aria-hidden="true">↗</span></h2>
+        <p>Follow the light from the moon tower down to the ferry.</p>
+      </div>
+    </a>
+  </section>
+  <footer><span>Little Worlds</span><span>Five scenes from Jiangnan</span></footer>
+</main>
+</body>
+</html>

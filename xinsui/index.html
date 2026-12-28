@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>2027 · 新岁安好</title>
+  <link rel="icon" href="data:,">
+  <script>
+    (function () {
+      var h = (window.location.hash || '').replace(/^#/, '').trim().toLowerCase();
+      if (!/^(write|pick|share|write\/(lion|plum|fish|moon)|share\/(lion|plum|fish|moon))$/.test(h)) {
+        document.documentElement.style.visibility = 'hidden';
+        var link = /^#(v1=|view\b|cover\b|letter\b)/i.test(location.hash) ? location.hash : '#letter';
+        window.location.replace('plum.html' + link);
+      }
+    })();
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; width: 100%; }
+    body {
+      min-height: 100svh;
+      background-color: #f3ece0;
+      color: #3a2b20;
+      font-family: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    #boot-retry button { min-height: 44px; padding: 6px 18px; font: inherit; }
+  </style>
+  <link rel="stylesheet" href="assets/letter.css">
+</head>
+<body class="mw-single-write">
+  <script src="assets/keepsake.js"></script>
+  <script src="assets/letter.js" data-page="index"></script>
+  <dialog id="boot-retry" aria-labelledby="boot-message" oncancel="event.preventDefault()">
+    <p id="boot-message">信笺未能完整载入，请重试。</p>
+    <button type="button" onclick="location.reload()">重新载入</button>
+  </dialog>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!document.querySelector('#write-letter, #compose-scene') ||
+          (/^#letter\b/i.test(location.hash) && !(window.GREETING && window.GREETING.message))) {
+        document.getElementById('boot-retry').showModal();
+      }
+    });
+  </script>
+</body>
+</html>
